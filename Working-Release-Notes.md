@@ -1,6 +1,7 @@
 Breaking Changes
 =================
-* #70 - Corrected resources being moved under `job.interface` in 0.0.6. It should have been a top-level `job` member.
+* #70 - Corrected `resources` location from 0.0.6:
+  * `job.interface.resources` -> `job.resources`
 * #71 - Addition of `job.maintainer` object. Refactored `author*` within `job.maintainer`.
 * #72 - Corrected plurality of `job.tag` and `interface.inputData.mediaType`
 * #75 - Renamed `results_manifest.json` to `seed.output.manifest.json`
