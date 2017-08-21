@@ -4,7 +4,7 @@ Breaking Changes
   * `job.interface.resources` -> `job.resources`
 * #71 - Addition of `job.maintainer` object. Refactored `author*` within `job.maintainer`.
 * #72 - Corrected plurality of `job.tag` and `interface.inputData.mediaType`
-* #75 - Renamed `results_manifest.json` to `seed.output.manifest.json`
+* #84 - Renamed `results_manifest.json` to `seed.outputs.json`
 * #77 - Shortened the names of of fundamental members:
   * `job.interface.inputData` -> `job.interface.inputs`
   * `job.interface.outputData` -> `job.interface.outputs`
